@@ -27,7 +27,7 @@ Validated on the public **10x Genomics Human Melanoma (IF Stained FFPE)** datase
 
 | Spatial Neighborhood Enrichment | Top Spatially Variable Genes |
 | :---: | :---: |
-| ![Enrichment](figures/human_melanoma/03_neighborhood_enrichment.png) | ![SVGs](figures/human_melanoma/04_spatially_variable_genes.png) |
+| ![Enrichment](/figures/human_melanoma/03_neighborhood_enrichment.png) | ![SVGs](figures/human_melanoma/04_spatially_variable_genes.png) |
 
 
 ## Repository Structure

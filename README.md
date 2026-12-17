@@ -20,6 +20,7 @@ Validated on the public **10x Genomics Human Melanoma (IF Stained FFPE)** datase
 * **Neighborhood Enrichment (`Squidpy`):** Z-score spatial enrichment confirms strong intra-domain clustering, local intermixing between tumor sub-niches 3 and 4, and strong spatial exclusion between epidermal and deep tumor compartments.
 * **Spatially Variable Genes (Moran's *I*):** Unbiased spatial autocorrelation identifies epidermal differentiation markers **`FLG`**, **`LOR`**, and **`FLG2`** sharply localized along the stratum granulosum/corneum boundary (cluster 6).
 
+
 | Spatial Molecular Domains | Target Tumor & Immune Markers |
 | :---: | :---: |
 | ![Spatial Domains](figures/human_melanoma/01_spatial_domains.png) | ![Markers](figures/human_melanoma/02_target_markers.png) |
@@ -27,6 +28,7 @@ Validated on the public **10x Genomics Human Melanoma (IF Stained FFPE)** datase
 | Spatial Neighborhood Enrichment | Top Spatially Variable Genes |
 | :---: | :---: |
 | ![Enrichment](figures/human_melanoma/03_neighborhood_enrichment.png) | ![SVGs](figures/human_melanoma/04_spatially_variable_genes.png) |
+
 
 ## Repository Structure
 ```text

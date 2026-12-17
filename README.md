@@ -21,7 +21,7 @@ Validated on the public **10x Genomics Human Melanoma (IF Stained FFPE)** datase
 * **Spatially Variable Genes (Moran's *I*):** Unbiased spatial autocorrelation identifies epidermal differentiation markers **`FLG`**, **`LOR`**, and **`FLG2`** sharply localized along the stratum granulosum/corneum boundary (cluster 6).
 
 ## Visualizations
-All generated spatial figures are available in the [`figures/`](figures/) directory.
+All generated spatial figures are available in the [`figures/`](/figures/) directory.
 
 ## Repository Structure
 ```text
